@@ -1,0 +1,13 @@
+{
+    "pack": {
+        "id": "powersmod",
+        "pack_format": 15,
+        "description": "This my mod",
+        "version": "1.0.0"
+    },
+    "dependencies": {
+        "common": {},
+        "fabric": {},
+        "forge": {}
+    }
+}

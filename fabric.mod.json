@@ -1,0 +1,13 @@
+{
+    "schemaVersion": 1,
+    "authors": [
+        "NoobekEarth"
+    ],
+    "environment": "*",
+    "id": "powersmod",
+    "version": "1.0.0",
+    "name": "Powers",
+    "description": "This my mod",
+    "icon": "logo.png",
+    "license": "All rights reserved"
+}
