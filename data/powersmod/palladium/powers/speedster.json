@@ -1,0 +1,27 @@
+{
+    "name": "Speedster",
+    "persistent_data": true,
+    "background": "minecraft:textures/block/white_wool.png",
+    "icon": "minecraft:lightning_rod",
+    "gui_display_type": "tree",
+    "abilities": {
+        "test_dummy":{
+            "type": "palladium:dummy",
+            "power": 1,
+            "cooldown": 10,
+            "conditions": {
+                "enabling": [],
+                "unlocking": []
+            }
+        },
+        "dummy_2":{
+            "type": "palladium:dummy",
+            "power": 1,
+            "cooldown": 10,
+            "conditions": {
+                "enabling": [],
+                "unlocking": []
+            }
+        }
+    }
+}
