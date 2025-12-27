@@ -5,23 +5,38 @@
     "icon": "minecraft:lightning_rod",
     "gui_display_type": "tree",
     "abilities": {
-        "test_dummy":{
-            "type": "palladium:dummy",
-            "power": 1,
-            "cooldown": 10,
-            "conditions": {
-                "enabling": [],
-                "unlocking": []
-            }
-        },
-        "dummy_2":{
-            "type": "palladium:dummy",
-            "power": 1,
-            "cooldown": 10,
-            "conditions": {
-                "enabling": [],
-                "unlocking": []
-            }
+        "Electric_beam":{
+    "type": "palladium:energy_beam",
+    "icon": "minecraft:lightning_rod",
+    "title": "Electric_beam",
+    "bar_color": "yellow",
+    "list_index": -1,
+    "gui_position": [
+        0,
+        0
+    ],
+    "description": "Thanks to your speed force connection shoot electric beam",
+    "energy_beam": "powersmod:lightning",
+    "damage_type": "null",
+    "damage": 3,
+    "max_distance": 30,
+    "speed": 0.5,
+    "set_on_fire_seconds": 0,
+    "cause_fire": false,
+    "smelt_blocks": false,
+    "commands_on_block_hit": [],
+    "commands_on_entity_hit": [],
+    "conditions": {
+        "enabling": [
+            {
+            "type": "palladium:held",
+            "cooldown": 0,
+            "key_type": "key_bind",
+            "needs_empty_hand": false
+        }
+        ], 
+        "disabling": []
         }
     }
-}
+    }
+    }
